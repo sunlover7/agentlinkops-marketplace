@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Five product skills for AgentLinkOps connection, backlink discovery, campaign preparation, local CRM records and focused linkable assets. Backlink monitoring with dated evidence.",
-    "version": "0.6.27"
+    "version": "0.6.28"
   },
   "plugins": [
     {
       "name": "agentlinkops",
       "description": "Five product skills for AgentLinkOps connection, backlink discovery, campaign preparation, local CRM records and focused linkable assets. Use the customer's own research and sender tools. Optional content and SEO are outside this pack; their separate artifacts await source, rights and dependency qualification.",
-      "version": "0.6.27",
+      "version": "0.6.28",
       "author": { "name": "AgentLinkOps", "url": "https://agentlinkops.com/" },
       "homepage": "https://docs.agentlinkops.com/quickstart",
       "repository": "https://github.com/sunlover7/agentlinkops-cli",
@@ -22,8 +22,8 @@
       "source": {
         "source": "github",
         "repo": "sunlover7/agentlinkops-cli",
-        "ref": "v0.6.27",
-        "sha": "4e47387a2098686c3439b40493bb48bb09b15896"
+        "ref": "v0.6.28",
+        "sha": "56283e911e581a7de4532aa5eb70baab448930f4"
       }
     }
   ]
